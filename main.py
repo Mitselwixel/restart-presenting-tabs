@@ -9,6 +9,10 @@ is the last image, because that is the part that actually hurts.
 
 import os
 
+# Bounty gate: the judged text is read from entry.txt inside
+# MAKEFUN_OUTPUT_DIR (default /output), not from stdout. Writing the
+# file explicitly is what makes the entry score instead of coming
+# back null, so main() must always create that directory and file.
 ENTRY = (
     "Restart required in 10 minutes \u2014 ideally while you're presenting, "
     "so everyone can watch your 40 tabs close."
